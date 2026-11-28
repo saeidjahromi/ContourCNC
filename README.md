@@ -13,11 +13,12 @@ earlier Python version).
 
 ![ContourCNC running a demo program in simulation](docs/images/contourcnc-1.14.png)
 
-> **Safety first.** This software moves real machinery. It has been used on one
-> PoKeys57CNC machine and is **not certified for any other setup**. Start in
-> Simulation, keep a hardware emergency stop within reach, and test every new
-> configuration with the spindle off and the tool clear of the work. You use it at
-> your own risk; there is no warranty.
+> **Use at your own risk.** This software moves real machinery and can damage the machine,
+> the work or you. It has been used on one PoKeys57CNC machine only. Treat it like code you
+> are developing yourself: **you are responsible for testing it on your own machine**,
+> step by step, before trusting it with a job. There is no warranty.
+> Read [Safety and your responsibility](#safety-and-your-responsibility) before connecting
+> a real controller.
 
 ## What it does
 
@@ -41,6 +42,34 @@ earlier Python version).
    **Reset** to enable simulated motion. Open one of the files in `samples\`.
 
 Settings, Home, offsets and job history are kept in the `data` folder next to the program.
+
+## Safety and your responsibility
+
+ContourCNC is provided as it is, **without any warranty**, and you use it **entirely at your
+own risk** (see sections 15 and 16 of the [licence](LICENSE)). The authors accept no
+liability for damage to machines, tools, workpieces, property or people.
+
+It has been developed and tested on **one** PoKeys57CNC machine. Your machine, wiring,
+drives, spindle, firmware and settings are different. So before you rely on it, test it
+on your machine as carefully as you would test code you wrote yourself, and take every
+precaution you know from working with CNC machines:
+
+- **A hardware emergency stop** that cuts power to the drives and spindle, within reach at
+  all times. Never depend on a software Stop alone.
+- **Start in Simulation**, then connect the real controller with the spindle off, no tool
+  in the collet and the axes clear of anything.
+- **Check each axis:** small jogs first, at low feed. Confirm direction, distance (scale)
+  and that limits and soft limits stop where you expect.
+- **Check the probe** input on its own before you probe, and the spindle with no tool.
+- **Run every new program in the air first** (Air run, or with Z well above the work and
+  the feed override turned down), then on scrap material.
+- **Re-test after every change:** a new version, new settings, firmware, wiring or another
+  program that may have changed the controller's settings.
+- **Stay at the machine** while it runs, wear eye and ear protection, keep hands and loose
+  clothing away from moving parts, and never leave it running unattended.
+
+If anything behaves unexpectedly, stop the machine with the emergency stop and investigate
+before continuing.
 
 ## Build from source
 
