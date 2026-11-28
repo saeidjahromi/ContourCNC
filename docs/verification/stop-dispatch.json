@@ -1,0 +1,15 @@
+{
+  "cpu_pressure_threads": 2,
+  "engine_sha256": "997e23379d6f0243d7dddebbcd46d6d6f442832fd84d2a579fd9da65297d6c40",
+  "hardware_accessed": false,
+  "logical_threads": 12,
+  "max_us": 93,
+  "os": "Windows 11 Version 26H2",
+  "p50_us": 26,
+  "p95_us": 54,
+  "p99_us": 77,
+  "passed": true,
+  "samples": 300,
+  "scope": "Service mailbox receipt to owner dispatch; simulation, no SDK call",
+  "spindle_off_cancels_older_start": true
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ContourCNC · Companion</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><div><strong>ContourCNC</strong><span class="subtitle">Companion</span></div><div class="header-actions"><button id="theme" aria-label="Switch light or dark theme">Light theme</button><button id="reset" class="danger" disabled>Reset <small>Stop &amp; disable only</small></button></div></header>
+<div class="connection" role="status"><span id="connection">Connecting to the PC…</span><button id="reconnect" hidden>Reconnect</button></div>
+<main>
+<section class="job panel" aria-labelledby="job-heading"><div class="panel-title"><h1 id="job-heading">Current job</h1><span id="phase">Waiting</span></div>
+<div class="job-content"><div id="filename">No program information yet</div><div class="progress-track"><progress id="progress" max="100" value="0" aria-label="Program lines submitted"></progress><span id="percent">—</span></div><div class="path-note">Program lines submitted · not time or measured cutting progress</div>
+<dl class="timing"><div><dt>Elapsed</dt><dd id="elapsed">—</dd></div><div><dt>Estimated remaining</dt><dd id="remaining">—</dd></div><div><dt>Feed · commanded</dt><dd id="feed">—</dd></div></dl>
+<canvas id="path" aria-label="Simplified XY toolpath and current reported tool position"></canvas><div class="path-note">XY preview · controller-reported position</div>
+<div class="code-heading"><h2>G-code</h2><span id="line">Waiting for a program</span></div><ol id="code" aria-label="Current program lines"></ol>
+<p id="job-message" class="message">Open ContourCNC on the PC and enable Companion.</p></div></section>
+<aside>
+<section class="panel"><div class="panel-title"><h2>Position <small>mm</small></h2><span id="fixture">—</span></div><div class="coordinates"><span></span><span>Work</span><span>Machine</span>
+<b>X</b><output id="wx" class="work">—</output><output id="mx" class="machine">—</output>
+<b>Y</b><output id="wy" class="work">—</output><output id="my" class="machine">—</output>
+<b>Z</b><output id="wz" class="work">—</output><output id="mz" class="machine">—</output></div></section>
+<section class="panel"><div class="panel-title"><h2>Step jog</h2><span>One tap · one move</span></div><div class="controls">
+<div class="fields"><label>Step · mm<select id="step"><option>0.01</option><option>0.1</option><option selected>1</option><option>5</option><option>10</option></select></label><label>Feed · mm/min<select id="jog-feed"><option>100</option><option selected>300</option><option>600</option><option>1000</option></select></label></div>
+<div class="keypad"><button data-axis="Y+" class="yplus" disabled>Y+</button><button data-axis="X-" class="xminus" disabled>X−</button><button data-axis="X+" class="xplus" disabled>X+</button><button data-axis="Y-" class="yminus" disabled>Y−</button><button data-axis="Z+" class="zplus" disabled>Z+</button><button data-axis="Z-" class="zminus" disabled>Z−</button></div>
+<p id="jog-hint">Enable an idle machine on the PC. Spindle must be stopped.</p></div></section>
+<section class="panel"><div class="panel-title"><h2>Z touch-off</h2><span>Spindle off</span></div><div class="controls"><div id="plate">Saved plate thickness: —</div><button id="probe" class="primary full" disabled>Review probing</button><div id="probe-phase" role="status"></div><p id="probe-message">Uses the probe sequence saved on your PC.</p><button id="cancel-probe" class="danger full" hidden>Stop probing</button></div></section>
+</aside></main>
+<div id="receipt" role="status" class="receipt" hidden></div>
+<footer>PC controls machining. Wi-Fi Reset is a software stop; keep the physical E-stop within reach.</footer>
+<dialog id="probe-review"><form method="dialog"><h2>Before Z touch-off</h2><p id="review-settings"></p><p id="review-sequence"></p><div class="checks">
+<button type="button" class="check" aria-pressed="false">Spindle fully stopped</button><button type="button" class="check" aria-pressed="false">Plate in position · clip attached · travel clear</button><button type="button" class="check" aria-pressed="false">I am beside the machine and physical E-stop</button></div>
+<p id="review-note">Keep this page visible until probing finishes. Loss of the iPad connection requests a probe stop.</p><div class="dialog-actions"><button value="cancel">Cancel</button><button type="button" id="confirm-probe" class="primary" disabled>Start probing</button></div></form></dialog>
+</body></html>

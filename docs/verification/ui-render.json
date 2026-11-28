@@ -1,0 +1,17 @@
+{
+  "device_pixel_ratio": 1.0,
+  "follow_tool": false,
+  "hardware_accessed": false,
+  "machine_travel_outline": true,
+  "max_ms": 3.3233,
+  "overlay_segments": 40000,
+  "p50_ms": 2.028,
+  "p95_ms": 2.8076,
+  "p99_ms": 3.1956,
+  "passed": true,
+  "preview_segments": 100000,
+  "samples": 161,
+  "scope": "Qt cached software rendering; no controller or service loaded",
+  "soft_limits_enabled": false,
+  "wall_seconds": 5.022
+}

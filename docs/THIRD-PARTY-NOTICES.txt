@@ -1,0 +1,28 @@
+ContourCNC
+
+grblHAL core: commit 4ec1ae44b857a70d2f9298344feac4b43ed0eb6b.
+GNU General Public License. Copyright notices and COPYING are included in
+third_party/grblhal. Native worker adapter and guarded build patches are
+included in native/engine.c and tools/build_engine.py.
+
+PoKeysLib: commit b4945fdaa5fbbc69f141219465257dc6b99320a2.
+Copyright PoLabs / Matevz Bosnak and other source authors. GNU Lesser General
+Public License version 2.1 or later. Includes HIDAPI code under its respective
+notices. All corresponding sources and exact transport-patch/build recipe are
+included in third_party/pokeyslib and native. DLLs are replaceable.
+
+Qt 6.8.3: Qt Group and contributors. Qt modules use their supplied LGPL/GPL
+or other license notices. Dynamic DLL deployment, no static Qt linkage.
+See bundled Qt license texts and https://www.qt.io/licensing/ . Qt source:
+https://download.qt.io/archive/qt/6.8/6.8.3/single/ .
+The optional separate ContourCompanion process additionally uses Qt HttpServer
+(GPL-3.0-only open-source distribution) and Qt WebSockets 6.8.3. Matching Qt
+module sources are available in the Qt source archive above. The companion uses
+Windows Schannel/CryptoAPI; it does not distribute an additional OpenSSL runtime.
+
+nlohmann JSON 3.12.0: MIT license, included at
+third_party/nlohmann/LICENSE.MIT.
+
+The source/build tools use Python during development. The application, motion
+service, controller adapter and planner executable do not require a Python
+runtime. This package contains no Mach4 binaries, licensing hooks or plugins.

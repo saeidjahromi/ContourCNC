@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/contour/icons">
+    <file alias="chevron-down.svg">assets/chevron-down.svg</file>
+  </qresource>
+</RCC>

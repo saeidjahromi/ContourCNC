@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "c6ef26df-6d91-4ff2-8654-5797a070db9d",
+  "author": "ContourCNC",
+  "description": {"": "Post an existing NC program and send its G-code and setup details to ContourCNC. Never starts machine motion."},
+  "version": "1.0.0",
+  "runOnStartup": true,
+  "supportedOS": "windows",
+  "editEnabled": true
+}

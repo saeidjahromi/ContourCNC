@@ -1,0 +1,17 @@
+(ContourCNC demonstration - mm, work zero at lower left, Z zero at top)
+G21 G90 G17 G94 G54
+G0 X10 Y10
+M3 S8000
+G4 P1
+G1 Z-2 F150
+G1 X90 F600
+G3 X100 Y20 I0 J10
+G1 Y60
+G3 X90 Y70 I-10 J0
+G1 X10
+G3 X0 Y60 I0 J-10
+G1 Y20
+G3 X10 Y10 I10 J0
+G0 Z0
+M5
+M30

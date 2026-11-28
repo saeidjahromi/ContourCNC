@@ -1,0 +1,11 @@
+# Build outputs and toolchains
+/build/
+/.tools/
+/native/build/
+aqtinstall.log
+
+# Packaged releases and install backups (kept on disk, not in history)
+/release/
+
+# Operator and development data: settings, Home, offsets, projects, G-code
+/data/

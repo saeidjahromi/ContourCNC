@@ -1,0 +1,14 @@
+{
+  "grblHAL-Simulator": {
+    "commit": "150e3f935e4b7cab7b90263b6b90b78912d9158d",
+    "source": "vendor/grblHAL-Simulator"
+  },
+  "grblHAL-core": {
+    "commit": "4ec1ae44b857a70d2f9298344feac4b43ed0eb6b",
+    "source": "vendor/grblHAL-Simulator/src/grbl"
+  },
+  "PoKeysLib": {
+    "commit": "b4945fdaa5fbbc69f141219465257dc6b99320a2",
+    "source": "vendor/PoKeysLib"
+  }
+}

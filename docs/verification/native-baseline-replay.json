@@ -1,0 +1,8 @@
+{
+  "tests": 88,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "hardware_contact": false,
+  "scope": "Frozen Python harness, rebuilt native bridge + mock DLLs only"
+}

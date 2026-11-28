@@ -1,0 +1,11 @@
+{
+  "qt": "6.8.3",
+  "qt_arch": "win64_msvc2022_64",
+  "qt_source": "https://download.qt.io via aqtinstall 3.3.0, checked archives",
+  "selection_note": "6.12.0 and 6.11.3 metadata checksums were unavailable. 6.8.3 is a verified available MSVC2022 kit. No Qt Python package is used.",
+  "cpp": "C++20, Visual Studio 2022 Build Tools x64",
+  "engine": "GNU C11, existing GCC 16.2.0 w64devkit, isolated executable",
+  "json": "nlohmann 3.12.0",
+  "json_sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63",
+  "python": "3.12 build/verification tooling only; not deployed"
+}

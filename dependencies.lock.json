@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "host": {"language": "C++20", "compiler": "MSVC 19.44.35226", "architecture": "x64", "qt": "6.8.3", "qt_kit": "msvc2022_64", "linkage": "dynamic"},
+  "engine": {"language": "GNU C11", "compiler": "GCC 16.2.0 w64devkit", "isolation": "separate native executable", "grblhal_commit": "4ec1ae44b857a70d2f9298344feac4b43ed0eb6b", "simulator_source_commit": "150e3f935e4b7cab7b90263b6b90b78912d9158d"},
+  "pokeys": {"repository": "https://github.com/PoLabsEE/PoKeysLib", "commit": "b4945fdaa5fbbc69f141219465257dc6b99320a2", "bridge_abi": 10, "recipe": "native/pokeys_build.py", "frame_encoding_bits": 16, "motion_interval_us": 1000},
+  "json": {"version": "3.12.0", "header_sha256": "aaf127c04cb31c406e5b04a63f1ae89369fccde6d8fa7cdda1ed4f32dfc5de63"},
+  "companion": {"qt_modules": ["HttpServer", "WebSockets"], "qt": "6.8.3", "tls_backend": "Windows Schannel", "identity_storage": "Windows current-user DPAPI", "network_enabled_by_default": false},
+  "build_tools": {"cmake": "4.3.3", "aqtinstall": "3.3.0", "python_runtime_deployed": false}
+}

@@ -1,0 +1,247 @@
+{
+  "version": "0.7.3",
+  "status": "offline verification and packaged simulation passed; physical retest pending",
+  "hardware_accessed": false,
+  "machine_commands_sent": false,
+  "native_engine_changed": false,
+  "pokeys_transport_changed": false,
+  "motion_service_changed": "Atomic control classification and preservation of pending pause/resume",
+  "verification": {
+    "full_suite": {
+      "report": "tests-0.7.3-full-final.xml",
+      "junit_cases": 1169,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 256.583,
+      "pytest_tests_passed": 1021,
+      "subtests_passed": 148
+    },
+    "service_regressions": {
+      "report": "tests-0.7.3-service-review.xml",
+      "junit_cases": 25,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 18.291
+    },
+    "final_presentation": {
+      "report": "tests-0.7.3-presentation-final.xml",
+      "junit_cases": 12,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 8.356
+    },
+    "windows_scale_150": {
+      "report": "tests-0.7.3-scale150.xml",
+      "junit_cases": 6,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 8.347
+    },
+    "packaged_service": {
+      "parent_pid": 2480,
+      "service_pid": 33820,
+      "connected": false,
+      "armed": false,
+      "hardware_accessed": false,
+      "qt_imported_in_parent": true,
+      "service_exited": true,
+      "service_exitcode": 0
+    },
+    "packaged_release": {
+      "native_hashes": {
+        "bin/contour-engine.exe": "bf6f91ccf37550100908fe3ec9ac509f98e031b3b28e7bf69e5ecba73ace0624",
+        "native/bin/ContourPoKeys.dll": "6440ec5a7df34760125de5ebd1624b1c38e7dadd2ed614d2bbe01825fc2f0be3",
+        "native/bin/PoKeysLib.dll": "6f0eedc48604c66235f3c3474343e5317574c03fac85b5c0533dc6c17df0b9f5"
+      },
+      "corresponding_source_verified": true,
+      "packaged_simulation": {
+        "plan_frames": 33974,
+        "duration": 33.974,
+        "hardware_connected": false,
+        "simulation_completed": true,
+        "final_machine": [
+          10.0,
+          10.0,
+          0.0
+        ],
+        "pokeys_dll_loaded": true,
+        "screenshot": "C:\\src\\ContourCNC\\build\\release-0.7.3-delivery\\ContourCNC\\data\\ui-smoke.png"
+      },
+      "executable_sha256": "8267810c48a20379fa60d80bcf10ada16d061d63608b48f163329e8bda20f6c3",
+      "hardware_access": false
+    },
+    "ui_performance": {
+      "version": 1,
+      "application_version": "0.7.3",
+      "python": "3.12.10",
+      "qt": "6.12.0",
+      "qt_platform": "windows",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "font": {
+        "family": "Segoe UI",
+        "point_size": 9.0,
+        "pixel_size": 12
+      },
+      "screen": {
+        "logical_dpi": 96.0,
+        "device_pixel_ratio": 1.0
+      },
+      "hardware_accessed": false,
+      "production_data_modified": false,
+      "timers_stopped": true,
+      "hidden_native_windows": true,
+      "paint_measurement": "explicit QImage render (includes image clear)",
+      "measurements": {
+        "idle_refresh": {
+          "samples": 120,
+          "median_us": 224.65,
+          "p95_us": 308.1,
+          "max_us": 456.7,
+          "min_us": 222.2
+        },
+        "idle_refresh_events": {
+          "samples": 120,
+          "median_us": 1281.15,
+          "p95_us": 1699.1,
+          "max_us": 2473.7,
+          "min_us": 1189.9
+        },
+        "moving_refresh_events": {
+          "samples": 120,
+          "median_us": 2449.3,
+          "p95_us": 3322.8,
+          "max_us": 3796.9,
+          "min_us": 2225.1
+        },
+        "cached_window_paint": {
+          "samples": 120,
+          "median_us": 284.1,
+          "p95_us": 387.1,
+          "max_us": 670.3,
+          "min_us": 276.0
+        },
+        "cached_path_layer_900x600": {
+          "samples": 120,
+          "median_us": 2.4,
+          "p95_us": 2.5,
+          "max_us": 3.0,
+          "min_us": 2.3
+        },
+        "cached_paint_900x600": {
+          "samples": 120,
+          "median_us": 399.1,
+          "p95_us": 598.9,
+          "max_us": 816.7,
+          "min_us": 384.1
+        },
+        "cold_geometry_and_layer_900x600": {
+          "samples": 7,
+          "median_us": 223070.7,
+          "p95_us": 231089.6,
+          "max_us": 231089.6,
+          "min_us": 221985.6
+        },
+        "cold_layer_900x600": {
+          "samples": 7,
+          "median_us": 157383.3,
+          "p95_us": 160713.2,
+          "max_us": 160713.2,
+          "min_us": 150663.1
+        }
+      },
+      "window_geometry": [
+        {
+          "requested": [
+            1280,
+            720
+          ],
+          "actual": [
+            1280,
+            720
+          ],
+          "minimum": [
+            1000,
+            720
+          ],
+          "minimum_hint": [
+            996,
+            684
+          ],
+          "size_hint": [
+            996,
+            831
+          ],
+          "toolpath": [
+            685,
+            145
+          ],
+          "font": {
+            "family": "Segoe UI",
+            "point_size": 9.0,
+            "pixel_size": 12
+          }
+        },
+        {
+          "requested": [
+            1440,
+            940
+          ],
+          "actual": [
+            1440,
+            940
+          ],
+          "minimum": [
+            1000,
+            720
+          ],
+          "minimum_hint": [
+            996,
+            684
+          ],
+          "size_hint": [
+            996,
+            831
+          ],
+          "toolpath": [
+            845,
+            236
+          ],
+          "font": {
+            "family": "Segoe UI",
+            "point_size": 9.0,
+            "pixel_size": 12
+          }
+        }
+      ],
+      "preview": {
+        "path": "C:\\src\\ContourCNC\\build\\offline-gil-review-070\\recorded-preview-points.json",
+        "points": 30318,
+        "kind": "recorded field-job geometry"
+      },
+      "fixed_toolpath": {
+        "logical_size": [
+          900,
+          600
+        ],
+        "actual": [
+          900,
+          600
+        ],
+        "device_pixel_ratio": 1.0
+      },
+      "backend_attempts": []
+    }
+  },
+  "reports": [
+    "ui-review-0.7.3.txt",
+    "code-review-0.7.3.txt",
+    "OPEN-ISSUES.txt"
+  ],
+  "remaining": [
+    "IdleStatus can drop a second session error; default motion service separately retains faults",
+    "Synchronous cold preview rebuild",
+    "Uniform preview decimation can omit short features",
+    "Orphan preview plan files persist at close",
+    "Durable writes and per-folder instance ownership hardening"
+  ]
+}

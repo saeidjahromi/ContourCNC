@@ -1,0 +1,13 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {"name":"msvc","generator":"Visual Studio 17 2022","architecture":"x64","binaryDir":"${sourceDir}/build/msvc","cacheVariables":{"CMAKE_PREFIX_PATH":"${sourceDir}/.tools/Qt/6.8.3/msvc2022_64","CONTOUR_BUILD_TESTS":"ON"}},
+    {"name":"asan","inherits":"msvc","binaryDir":"${sourceDir}/build/asan","cacheVariables":{"CONTOUR_SANITIZE":"ON"}}
+  ],
+  "buildPresets": [
+    {"name":"release","configurePreset":"msvc","configuration":"Release","jobs":8},
+    {"name":"debug","configurePreset":"msvc","configuration":"Debug","jobs":8},
+    {"name":"asan","configurePreset":"asan","configuration":"RelWithDebInfo","jobs":8}
+  ],
+  "testPresets": [{"name":"offline","configurePreset":"msvc","configuration":"Release","output":{"outputOnFailure":true}}]
+}
